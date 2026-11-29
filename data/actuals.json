@@ -1252,6 +1252,83 @@
      "SEA": 0.531
     }
    }
+  },
+  "W12": {
+   "asOf": "Nov 28 (9 pending)",
+   "picks": {
+    "JAX": 17,
+    "HOU": 1,
+    "MIN": 12,
+    "WAS": 24,
+    "CIN": 11,
+    "NYJ": 11,
+    "NYG": 7,
+    "CLE": 4,
+    "TB": 1
+   },
+   "won": [],
+   "lost": [],
+   "pending": [
+    "JAX",
+    "HOU",
+    "MIN",
+    "WAS",
+    "CIN",
+    "NYJ",
+    "NYG",
+    "CLE",
+    "TB"
+   ],
+   "source": "https://www.circasports.com/wp-content/uploads/2026/11/Circa-Survivor-2026-Week-12b-Selections.pdf",
+   "hs": {
+    "TG": {
+     "GB": 0.435,
+     "LAR": 0.565,
+     "CHI": 0.525,
+     "DET": 0.475,
+     "PHI": 0.209,
+     "DAL": 0.791,
+     "KC": 0.41,
+     "BUF": 0.59,
+     "DEN": 0.674,
+     "PIT": 0.326
+    },
+    "XM": {
+     "HOU": 0.699,
+     "PHI": 0.301,
+     "GB": 0.371,
+     "CHI": 0.629,
+     "BUF": 0.559,
+     "DEN": 0.441,
+     "LAR": 0.469,
+     "SEA": 0.531
+    }
+   },
+   "fv": {
+    "BAL": 0.4,
+    "HOU": 2.71,
+    "NO": 0.72,
+    "CIN": 3.84,
+    "NYJ": 0.11,
+    "MIA": 0,
+    "ATL": 0.12,
+    "MIN": 2.28,
+    "NYG": 0.59,
+    "IND": 0.22,
+    "LV": 0.34,
+    "CLE": 0.24,
+    "TEN": 0.03,
+    "JAX": 2.65,
+    "WAS": 0.99,
+    "ARI": 0.1,
+    "SEA": 3.21,
+    "SF": 3.37,
+    "NE": 0.94,
+    "LAC": 0.43,
+    "CAR": 0.69,
+    "TB": 1.57
+   },
+   "fvAt": "2026-11-29T03:46:32.593Z"
   }
  }
 }
