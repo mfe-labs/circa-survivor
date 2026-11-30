@@ -1254,7 +1254,7 @@
    }
   },
   "W12": {
-   "asOf": "Nov 29 (9 pending)",
+   "asOf": "Nov 29 (2 pending)",
    "picks": {
     "JAX": 17,
     "HOU": 1,
@@ -1266,16 +1266,17 @@
     "CLE": 4,
     "TB": 1
    },
-   "won": [],
-   "lost": [],
-   "pending": [
+   "won": [
     "JAX",
     "HOU",
     "MIN",
     "WAS",
     "CIN",
     "NYJ",
-    "NYG",
+    "NYG"
+   ],
+   "lost": [],
+   "pending": [
     "CLE",
     "TB"
    ],
