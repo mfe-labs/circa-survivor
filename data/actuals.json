@@ -1254,7 +1254,7 @@
    }
   },
   "W12": {
-   "asOf": "Nov 29 (2 pending)",
+   "asOf": "Nov 30 (1 pending)",
    "picks": {
     "JAX": 17,
     "HOU": 1,
@@ -1275,9 +1275,10 @@
     "NYJ",
     "NYG"
    ],
-   "lost": [],
+   "lost": [
+    "CLE"
+   ],
    "pending": [
-    "CLE",
     "TB"
    ],
    "source": "https://www.circasports.com/wp-content/uploads/2026/11/Circa-Survivor-2026-Week-12b-Selections.pdf",
