@@ -1332,7 +1332,7 @@
    }
   },
   "W13": {
-   "asOf": "Dec 6 (1 pending)",
+   "asOf": "Dec 8 (final)",
    "picks": {
     "DEN": 34,
     "DET": 5,
@@ -1350,6 +1350,7 @@
     "DET",
     "GB",
     "MIN",
+    "SEA",
     "TB"
    ],
    "lost": [
@@ -1358,9 +1359,7 @@
     "PHI",
     "CIN"
    ],
-   "pending": [
-    "SEA"
-   ],
+   "pending": [],
    "source": "https://www.circasports.com/wp-content/uploads/2026/12/Circa-Survivor-2026-Week-13-Selections.pdf",
    "fv": {
     "KC": 3.03,
