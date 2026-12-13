@@ -1416,6 +1416,87 @@
      "SEA": 0.5
     }
    }
+  },
+  "W14": {
+   "asOf": "Dec 13 (7 pending)",
+   "picks": {
+    "SEA": 13,
+    "DET": 24,
+    "CAR": 12,
+    "CHI": 20,
+    "JAX": 1,
+    "LV": 1,
+    "TB": 1
+   },
+   "won": [],
+   "lost": [],
+   "pending": [
+    "SEA",
+    "DET",
+    "CAR",
+    "CHI",
+    "JAX",
+    "LV",
+    "TB"
+   ],
+   "source": "https://www.circasports.com/wp-content/uploads/2026/12/Circa-Survivor-2026-Week-14-Selections.pdf",
+   "hs": {
+    "TG": {
+     "GB": 0.435,
+     "LAR": 0.565,
+     "CHI": 0.525,
+     "DET": 0.475,
+     "PHI": 0.209,
+     "DAL": 0.791,
+     "KC": 0.41,
+     "BUF": 0.59,
+     "DEN": 0.674,
+     "PIT": 0.326
+    },
+    "XM": {
+     "HOU": 0.668,
+     "PHI": 0.332,
+     "GB": 0.338,
+     "CHI": 0.662,
+     "BUF": 0.524,
+     "DEN": 0.476,
+     "LAR": 0.455,
+     "SEA": 0.545
+    }
+   },
+   "fv": {
+    "MIN": 1.52,
+    "NE": 1.05,
+    "DEN": 1.84,
+    "NYJ": 0.34,
+    "ATL": 0.13,
+    "CLE": 0.12,
+    "CHI": 1,
+    "MIA": 0,
+    "HOU": 1.62,
+    "WAS": 0.64,
+    "NO": 0.61,
+    "CAR": 0.65,
+    "IND": 0.04,
+    "PHI": 0.01,
+    "TB": 1.36,
+    "BAL": 0.42,
+    "TEN": 0.14,
+    "DET": 0.87,
+    "LAC": 0.57,
+    "LV": 0.3,
+    "KC": 2.91,
+    "CIN": 2.82,
+    "LAR": 1.28,
+    "SF": 3.01,
+    "NYG": 0.51,
+    "SEA": 1.55,
+    "BUF": 2.12,
+    "GB": 1.11,
+    "PIT": 1.15,
+    "JAX": 1.94
+   },
+   "fvAt": "2026-12-13T08:35:48.368Z"
   }
  }
 }
