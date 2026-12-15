@@ -1418,7 +1418,7 @@
    }
   },
   "W14": {
-   "asOf": "Dec 13 (1 pending)",
+   "asOf": "Dec 15 (final)",
    "picks": {
     "SEA": 13,
     "DET": 24,
@@ -1433,14 +1433,13 @@
     "DET",
     "CAR",
     "CHI",
+    "JAX",
     "TB"
    ],
    "lost": [
     "LV"
    ],
-   "pending": [
-    "JAX"
-   ],
+   "pending": [],
    "source": "https://www.circasports.com/wp-content/uploads/2026/12/Circa-Survivor-2026-Week-14-Selections.pdf",
    "fv": {
     "MIN": 1.52,
