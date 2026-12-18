@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-17T19:05:36.720Z",
+ "updatedAt": "2026-12-18T02:27:22.210Z",
  "prev": {
-  "updatedAt": "2026-12-17T03:17:53.177Z",
+  "updatedAt": "2026-12-17T19:05:36.720Z",
   "ratings": {
-   "ARI": -7.8,
+   "ARI": -7.7,
    "ATL": -5,
    "BAL": -1,
    "BUF": 6.4,
    "CAR": -0.4,
    "CHI": 4.9,
    "CIN": 4,
-   "CLE": -2.7,
+   "CLE": -2.8,
    "DAL": 1.2,
    "DEN": 3.5,
    "DET": 3.3,
@@ -21,10 +21,10 @@
    "KC": 5.8,
    "LAC": -3.1,
    "LAR": 4.4,
-   "LV": -5.7,
+   "LV": -5.8,
    "MIA": -8.8,
    "MIN": 3,
-   "NE": -1.8,
+   "NE": -1.6,
    "NO": -4.7,
    "NYG": -2.2,
    "NYJ": -3,
@@ -33,8 +33,8 @@
    "SEA": 6.1,
    "SF": 8.1,
    "TB": 0.5,
-   "TEN": -5.3,
-   "WAS": -1.2
+   "TEN": -5.4,
+   "WAS": -1.3
   }
  },
  "source": "blend of market spreads 33%, ESPN FPI 33%, nfelo 33%; the market fit uses 240 games this season (nflverse closing lines + current book, recent games weighted more: 3-week half-life), anchored to the Super Bowl futures market",
@@ -130,7 +130,7 @@
   "ATL": -3,
   "BAL": 0.5,
   "BUF": 5.9,
-  "CAR": -1.1,
+  "CAR": -1,
   "CHI": 4.2,
   "CIN": 3.4,
   "CLE": -2.7,
@@ -145,14 +145,14 @@
   "LAC": -3.2,
   "LAR": 4.2,
   "LV": -3.2,
-  "MIA": -9.3,
+  "MIA": -9.2,
   "MIN": 2.9,
   "NE": -1.1,
   "NO": -3.7,
   "NYG": -2.1,
-  "NYJ": -2.5,
+  "NYJ": -2.4,
   "PHI": -2.5,
-  "PIT": -0.5,
+  "PIT": -0.6,
   "SEA": 6.1,
   "SF": 6,
   "TB": -0.5,
@@ -196,7 +196,7 @@
     "ARI": -9.033,
     "MIA": -9.446
    },
-   "fetchedAt": "2026-12-17T19:05:36.720Z"
+   "fetchedAt": "2026-12-18T02:27:22.210Z"
   },
   "nfelo": {
    "asOf": "after Week 15",
@@ -234,7 +234,7 @@
     "ARI": -8.241530315173804,
     "MIA": -8.377590439947399
    },
-   "fetchedAt": "2026-12-17T19:05:36.720Z"
+   "fetchedAt": "2026-12-18T02:27:22.210Z"
   }
  },
  "ratings": {
@@ -257,14 +257,14 @@
   "LAC": -3.1,
   "LAR": 4.4,
   "LV": -5.8,
-  "MIA": -8.8,
+  "MIA": -8.7,
   "MIN": 3,
   "NE": -1.6,
   "NO": -4.7,
   "NYG": -2.2,
   "NYJ": -3,
   "PHI": -5.1,
-  "PIT": 0.2,
+  "PIT": 0.1,
   "SEA": 6.1,
   "SF": 8.1,
   "TB": 0.5,
