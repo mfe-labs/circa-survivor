@@ -1500,7 +1500,7 @@
    }
   },
   "W15": {
-   "asOf": "Dec 19 (5 pending)",
+   "asOf": "Dec 20 (final)",
    "picks": {
     "GB": 43,
     "WAS": 7,
@@ -1510,16 +1510,16 @@
     "NYG": 1
    },
    "won": [
-    "SEA"
-   ],
-   "lost": [],
-   "pending": [
     "GB",
-    "WAS",
-    "TB",
+    "SEA",
     "NYJ",
     "NYG"
    ],
+   "lost": [
+    "WAS",
+    "TB"
+   ],
+   "pending": [],
    "source": "https://www.circasports.com/wp-content/uploads/2026/12/Circa-Survivor-2026-Week-15-Selections.pdf",
    "fv": {
     "SF": 2.16,
