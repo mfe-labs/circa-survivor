@@ -1580,6 +1580,91 @@
      "SEA": 0.674
     }
    }
+  },
+  "W16": {
+   "asOf": "Dec 26 (8 pending)",
+   "picks": {
+    "BAL": 3,
+    "TB": 2,
+    "LAC": 8,
+    "NO": 15,
+    "DET": 1,
+    "MIN": 9,
+    "CIN": 11,
+    "LV": 2,
+    "CAR": 1,
+    "MIA": 2,
+    "NOPICK": 2
+   },
+   "won": [
+    "CIN"
+   ],
+   "lost": [
+    "MIN",
+    "NOPICK"
+   ],
+   "pending": [
+    "BAL",
+    "TB",
+    "LAC",
+    "NO",
+    "DET",
+    "LV",
+    "CAR",
+    "MIA"
+   ],
+   "source": "https://www.circasports.com/wp-content/uploads/2026/12/Circa-Survivor-2026-Week-16b-Selections.pdf",
+   "hs": {
+    "TG": {
+     "GB": 0.435,
+     "LAR": 0.565,
+     "CHI": 0.525,
+     "DET": 0.475,
+     "PHI": 0.209,
+     "DAL": 0.791,
+     "KC": 0.41,
+     "BUF": 0.59,
+     "DEN": 0.674,
+     "PIT": 0.326
+    },
+    "XM": {
+     "HOU": 0.721,
+     "PHI": 0.279,
+     "GB": 0.381,
+     "CHI": 0.619,
+     "BUF": 0.604,
+     "DEN": 0.396,
+     "LAR": 0.364,
+     "SEA": 0.636
+    }
+   },
+   "fv": {
+    "TB": 0.23,
+    "ATL": 0.08,
+    "WAS": 0.02,
+    "MIN": 0.47,
+    "CAR": 0.89,
+    "PIT": 0.12,
+    "CIN": 1.76,
+    "IND": 0,
+    "NE": 0.95,
+    "NYJ": 0,
+    "CLE": 0.8,
+    "BAL": 0.32,
+    "LAC": 0,
+    "MIA": 0,
+    "ARI": 0.01,
+    "NO": 0.04,
+    "SF": 1.99,
+    "KC": 1.92,
+    "JAX": 1.72,
+    "DAL": 0.24,
+    "NYG": 0.57,
+    "DET": 0.03,
+    "TEN": 0.02,
+    "LV": 0.28
+   },
+   "fvAt": "2026-12-27T02:39:08.506Z"
   }
  }
 }
