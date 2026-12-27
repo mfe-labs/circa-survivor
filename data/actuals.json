@@ -1614,30 +1614,6 @@
     "MIA"
    ],
    "source": "https://www.circasports.com/wp-content/uploads/2026/12/Circa-Survivor-2026-Week-16b-Selections.pdf",
-   "hs": {
-    "TG": {
-     "GB": 0.435,
-     "LAR": 0.565,
-     "CHI": 0.525,
-     "DET": 0.475,
-     "PHI": 0.209,
-     "DAL": 0.791,
-     "KC": 0.41,
-     "BUF": 0.59,
-     "DEN": 0.674,
-     "PIT": 0.326
-    },
-    "XM": {
-     "HOU": 0.721,
-     "PHI": 0.279,
-     "GB": 0.381,
-     "CHI": 0.619,
-     "BUF": 0.604,
-     "DEN": 0.396,
-     "LAR": 0.364,
-     "SEA": 0.636
-    }
-   },
    "fv": {
     "TB": 0.23,
     "ATL": 0.08,
@@ -1663,6 +1639,88 @@
     "DET": 0.03,
     "TEN": 0.02,
     "LV": 0.28
+   },
+   "fvAt": "2026-12-27T02:39:08.506Z",
+   "hs": {
+    "TG": {
+     "GB": 0.435,
+     "LAR": 0.565,
+     "CHI": 0.525,
+     "DET": 0.475,
+     "PHI": 0.209,
+     "DAL": 0.791,
+     "KC": 0.41,
+     "BUF": 0.59,
+     "DEN": 0.674,
+     "PIT": 0.326
+    },
+    "XM": {
+     "HOU": 0.721,
+     "PHI": 0.279,
+     "GB": 0.381,
+     "CHI": 0.619,
+     "BUF": 0.604,
+     "DEN": 0.396,
+     "LAR": 0.364,
+     "SEA": 0.636
+    }
+   }
+  },
+  "XM": {
+   "asOf": "Dec 26 (final)",
+   "picks": {
+    "CHI": 17,
+    "BUF": 4,
+    "HOU": 22,
+    "SEA": 11,
+    "PHI": 1,
+    "LAR": 1
+   },
+   "won": [
+    "CHI",
+    "BUF",
+    "HOU",
+    "SEA"
+   ],
+   "lost": [
+    "PHI",
+    "LAR"
+   ],
+   "pending": [],
+   "source": "https://www.circasports.com/wp-content/uploads/2026/12/Circa-Survivor-2026-Week-16a-Selections.pdf",
+   "hs": {
+    "TG": {
+     "GB": 0.435,
+     "LAR": 0.565,
+     "CHI": 0.525,
+     "DET": 0.475,
+     "PHI": 0.209,
+     "DAL": 0.791,
+     "KC": 0.41,
+     "BUF": 0.59,
+     "DEN": 0.674,
+     "PIT": 0.326
+    },
+    "XM": {
+     "HOU": 0.721,
+     "PHI": 0.279,
+     "GB": 0.381,
+     "CHI": 0.619,
+     "BUF": 0.604,
+     "DEN": 0.396,
+     "LAR": 0.364,
+     "SEA": 0.636
+    }
+   },
+   "fv": {
+    "HOU": 0.93,
+    "PHI": 0,
+    "GB": 0.64,
+    "CHI": 0.47,
+    "BUF": 1.97,
+    "DEN": 1.14,
+    "LAR": 0.36,
+    "SEA": 0.48
    },
    "fvAt": "2026-12-27T02:39:08.506Z"
   }
