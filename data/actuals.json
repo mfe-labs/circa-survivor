@@ -1582,7 +1582,7 @@
    }
   },
   "W16": {
-   "asOf": "Dec 26 (8 pending)",
+   "asOf": "Dec 27 (1 pending)",
    "picks": {
     "BAL": 3,
     "TB": 2,
@@ -1597,21 +1597,21 @@
     "NOPICK": 2
    },
    "won": [
-    "CIN"
-   ],
-   "lost": [
-    "MIN",
-    "NOPICK"
-   ],
-   "pending": [
     "BAL",
     "TB",
     "LAC",
     "NO",
-    "DET",
+    "CIN",
     "LV",
-    "CAR",
-    "MIA"
+    "CAR"
+   ],
+   "lost": [
+    "MIN",
+    "MIA",
+    "NOPICK"
+   ],
+   "pending": [
+    "DET"
    ],
    "source": "https://www.circasports.com/wp-content/uploads/2026/12/Circa-Survivor-2026-Week-16b-Selections.pdf",
    "fv": {
